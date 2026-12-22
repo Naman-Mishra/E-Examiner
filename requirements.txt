@@ -1,0 +1,35 @@
+# eExaminer - Examination Management & Monitoring
+# Python 3.11 recommended. Tested on Windows 11 with the versions below.
+#
+# NumPy is pinned to 1.26.4 because MediaPipe 0.10.21 requires numpy<2.
+# Pandas 2.3.3 is used because Pandas 3.x requires NumPy 2.x.
+# protobuf 4.25.9 is used because MediaPipe needs protobuf<5 while InsightFace/onnx
+# need protobuf>=4.
+#
+# For a smaller download on a CPU-only laptop, install the CPU builds of PyTorch first:
+#   python -m pip install torch==2.16.0 torchvision==0.29.2 --index-url https://download.pytorch.org/whl/cpu
+# Then install the remaining packages:
+#   python -m pip install -r requirements.txt
+#
+# Face recognition reuses Attendify's recognizer.py and
+# InsightFace embeddings (requirements above in the attendance project:
+# insightface==2.1, onnxruntime==1.22.0, onnx==1.17.0, protobuf==4.25.9).
+# YOLO models (yolo11n.pt and yolo11n-pose.pt) are downloaded into models/
+# with:  python scripts/download_models.py   (or main.py --setup-models)
+
+numpy==1.26.4
+opencv-contrib-python==4.11.0.86
+mediapipe==0.10.21
+ultralytics==8.4.251
+torch==2.16.0
+torchvision==0.29.2
+pandas==2.3.3
+openpyxl==3.1.5
+Pillow==13.0.0
+customtkinter==5.2.2
+insightface==2.1
+onnxruntime==1.22.0
+onnx==1.17.0
+protobuf==4.25.9
+# ByteTrack person tracking in Ultralytics needs the linear assignment package.
+lap==0.5.14

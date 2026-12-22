@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Local application data
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/*.log*
+data/settings.json
+data/*.tmp
+
+# Downloads and temporary files
+models/*.pt
+*.part
+*.tmp
